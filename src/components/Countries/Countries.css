@@ -1,0 +1,33 @@
+.container {
+  width: 85%;
+  margin: auto;
+  font-family: cursive;
+  text-align: center;
+  cursor: pointer;
+}
+
+.section-title {
+  color: gray;
+}
+
+.section-title:hover {
+  color: #eb5050;
+}
+
+.country-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  .container {
+    width: 95%;
+    margin: auto;
+  }
+
+  .country-container {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
